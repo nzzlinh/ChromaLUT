@@ -4,12 +4,13 @@ An Android app that turns `.cube` and HaldCLUT looks into looks a **Sony α6000*
 
 **[Download the APK](https://github.com/nzzlinh/ChromaLUT/releases)** (Android 10 or later)
 
-> **Test version.** It works on an Android emulator with a simulated camera. The USB install and the colours have not been confirmed on a real phone and camera yet.
+> **Early version.** Installing Recipe Lab over USB-OTG works on a real phone and α6000. How closely the preview matches the camera's own JPEGs has not been measured yet, so take the colour figures as estimates.
 
 <p>
-  <img src="images/setup.png" width="260" alt="First start: supported cameras and setup steps">
-  <img src="images/preview.png" width="260" alt="Preview of a look, before and after">
-  <img src="images/accuracy.png" width="260" alt="Tone curve and estimated colour error of a look">
+  <img src="images/install.png" width="200" alt="Installing Recipe Lab on the camera over a USB-OTG cable">
+  <img src="images/connect.png" width="200" alt="Guide: hold C1 on the camera to show its QR code">
+  <img src="images/preview.png" width="200" alt="Preview of a look, before and after">
+  <img src="images/accuracy.png" width="200" alt="Tone curve and estimated colour error of a look">
 </p>
 
 ## What it does
@@ -28,6 +29,11 @@ Installing Recipe Lab changes the software on your camera. Sony has not approved
 ## Install
 1. Download the newest `ChromaLUT-….apk` from [Releases](https://github.com/nzzlinh/ChromaLUT/releases).
 2. Open it, and allow your browser or file app to install apps when Android asks.
+
+Then, in the app:
+1. Connect the camera with a USB-OTG cable and tap **Check FW & install Recipe Lab**.
+2. In Recipe Lab on the camera, hold **C1** for about a second. A QR code appears.
+3. Tap **Scan camera QR** in the app and point the phone at the camera's screen.
 
 Every release has a `.sha256` file. All versions are signed with the certificate with this SHA-256:
 `4F:1E:D4:90:2F:26:77:01:B1:4A:14:A7:C2:51:E7:74:6B:56:7C:A4:58:70:26:F2:14:0A:88:15:47:22:76:E9`
