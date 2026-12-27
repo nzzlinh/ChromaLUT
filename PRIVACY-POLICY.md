@@ -1,0 +1,32 @@
+# Privacy Policy — ChromaLUT (3D LUT Studio for α6000)
+
+*Last updated: December 27, 2026*
+
+**ChromaLUT** is a companion app for converting 3D LUTs and syncing them over local Wi-Fi Direct to a Sony α6000 running the Recipe Lab 3D LUT Fork. We do not operate cloud servers, we do not track you, and we do not collect, store, or sell personal data.
+
+## 1. Data We Collect
+**None.** All LUT files, sample photos, camera calibration curves (`curves.json`), and settings remain strictly on your device in app-private storage.
+
+## 2. Permissions Used & Why
+- **Camera (`android.permission.CAMERA`):** Used **only** to scan the local Wi-Fi QR code displayed on your camera's screen (`Sync recipes` / `Transfer to phone`). Camera frames are processed strictly in-memory on-device and are never saved or transmitted.
+- **Wi-Fi (`ACCESS_WIFI_STATE`, `ACCESS_NETWORK_STATE`, `CHANGE_NETWORK_STATE`):** Used **only** to connect directly to your camera's Wi-Fi hotspot for transferring `.RLT` LUTs, `.YML` recipes, and preview/calibration photos. This traffic never leaves your local camera link.
+- **Internet (`INTERNET`):** Used **only** when you install or download Recipe Lab in the app. The app then fetches one file from its GitHub release (`github.com`). GitHub sees your IP address, as with any download; the app sends nothing else. See [GitHub's privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
+- **USB (host mode):** Used **only** to check your camera's model, firmware and battery and to install Recipe Lab on it. What the camera reports is shown to you and not stored.
+- **File / Photo Picker (Android Storage Access Framework):** Used **only** when you explicitly choose a `.cube`, `.png` HaldCLUT, `.ARW`/`.JPG` photo, or `curves.json` file to import.
+
+## 3. Third-Party Services, Analytics & Ads
+- **No analytics SDKs** (no Firebase Analytics, no Crashlytics, no telemetry).
+- **No advertising SDKs.**
+- **GitHub** hosts the Recipe Lab file that the app downloads on request.
+- **Ko-fi and GitHub links** ("Support the project", "Report a problem") open in your browser only when you tap them; those sites' own policies then apply.
+- **No cloud uploads or user accounts.**
+
+## 4. Deleting Your Data
+Uninstalling **ChromaLUT** (or clearing app storage in Android Settings) permanently deletes all imported LUTs, calibration curves, and cached preview photos stored by the app.
+
+## 5. Trademark & Independence Notice
+ChromaLUT is an independent, unofficial application and is not affiliated with, endorsed, or sponsored by Sony Corporation, Fujifilm, Kodak, Leica, Canon, Ricoh, or Hasselblad.
+
+## 6. Contact
+For privacy questions or support, please open an issue at:  
+`https://github.com/nzzlinh/ChromaLUT/issues`

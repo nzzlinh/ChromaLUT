@@ -1,0 +1,41 @@
+# ChromaLUT
+
+An Android app that turns `.cube` and HaldCLUT looks into looks a **Sony α6000** applies itself, in the viewfinder and in its JPEGs. See how a look will come out, then send it to the camera over Wi-Fi.
+
+**[Download the APK](https://github.com/nzzlinh/ChromaLUT/releases)** (Android 10 or later)
+
+> **Test version.** It works on an Android emulator with a simulated camera. The USB install and the colours have not been confirmed on a real phone and camera yet.
+
+<p>
+  <img src="images/setup.png" width="260" alt="First start: supported cameras and setup steps">
+  <img src="images/preview.png" width="260" alt="Preview of a look, before and after">
+  <img src="images/accuracy.png" width="260" alt="Tone curve and estimated colour error of a look">
+</p>
+
+## What it does
+- Imports `.cube` 3D LUTs and HaldCLUT pictures, and keeps them in a library on the phone.
+- Previews each look as the camera will render it, with the estimated colour error.
+- Sends looks to the camera's 16 slots over the camera's own Wi-Fi.
+- Calibrates the preview to your camera from a RAW+JPEG photo.
+- Checks the camera's firmware and installs Recipe Lab over a USB-OTG cable.
+
+## What you need
+- **Sony α6000 (ILCE-6000) with firmware 3.21.** Other cameras are not supported.
+- **The [3D LUT fork of Recipe Lab](https://github.com/nzzlinh/recipe-lab-sony-pmca)** on the camera. ChromaLUT can download and install it.
+
+Installing Recipe Lab changes the software on your camera. Sony has not approved this, and you do it at your own risk.
+
+## Install
+1. Download the newest `ChromaLUT-….apk` from [Releases](https://github.com/nzzlinh/ChromaLUT/releases).
+2. Open it, and allow your browser or file app to install apps when Android asks.
+
+Every release has a `.sha256` file. All versions are signed with the certificate with this SHA-256:
+`4F:1E:D4:90:2F:26:77:01:B1:4A:14:A7:C2:51:E7:74:6B:56:7C:A4:58:70:26:F2:14:0A:88:15:47:22:76:E9`
+
+## Good to know
+- No account, no ads, no tracking. See the [privacy policy](PRIVACY-POLICY.md).
+- ChromaLUT is free. A paid Pro version with extra features may follow later.
+- The source code is not published; this repository holds the releases. See the [terms of use](LICENSE.txt).
+- Found a problem? [Open an issue](https://github.com/nzzlinh/ChromaLUT/issues). To support the project: [Ko-fi](https://ko-fi.com/linhnguyenduy).
+
+ChromaLUT is an independent, unofficial app and is not affiliated with, endorsed or sponsored by Sony, Fujifilm or any other camera or film maker. Sample photo in the screenshots: John K Thorne, CC0, via Wikimedia Commons.

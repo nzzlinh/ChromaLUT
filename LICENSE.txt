@@ -1,0 +1,8 @@
+ChromaLUT
+Copyright (c) 2026 Linh D Nguyen. All rights reserved.
+
+You may install and use ChromaLUT free of charge, and you may share the unmodified APK file. You may not sell it, or distribute modified versions of it. The source code is not published.
+
+Parts of the app made by others stay under their own licences, which these terms do not limit. They are listed in the app under "About ChromaLUT", "Licences and credits".
+
+ChromaLUT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. TO THE EXTENT PERMITTED BY LAW, THE AUTHOR IS NOT LIABLE FOR ANY DAMAGE ARISING FROM ITS USE, INCLUDING DAMAGE TO A CAMERA OR A PHONE AND LOSS OF PHOTOS.
