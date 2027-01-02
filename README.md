@@ -9,11 +9,13 @@ An Android app that turns `.cube` and HaldCLUT looks into looks a **Sony α6000*
 <p>
   <img src="images/install.png" width="200" alt="Installing Recipe Lab on the camera over a USB-OTG cable">
   <img src="images/connect.png" width="200" alt="Guide: hold C1 on the camera to show its QR code">
+  <img src="images/looks.png" width="200" alt="A film look from the built-in browser, before and after">
   <img src="images/preview.png" width="200" alt="Preview of a look, before and after">
   <img src="images/accuracy.png" width="200" alt="Tone curve and estimated colour error of a look">
 </p>
 
 ## What it does
+- Has 60 free film looks built in: color negative, slide, black and white, instant and creative. See each on your own photo and send it to the camera. They work without internet.
 - Imports `.cube` 3D LUTs and HaldCLUT pictures, and keeps them in a library on the phone.
 - Previews each look as the camera will render it, with the estimated colour error.
 - Sends looks to the camera's 16 slots over the camera's own Wi-Fi.
@@ -44,4 +46,4 @@ Every release has a `.sha256` file. All versions are signed with the certificate
 - The source code is not published; this repository holds the releases. See the [terms of use](LICENSE.txt).
 - Found a problem? [Open an issue](https://github.com/nzzlinh/ChromaLUT/issues). To support the project: [Ko-fi](https://ko-fi.com/linhnguyenduy).
 
-ChromaLUT is an independent, unofficial app and is not affiliated with, endorsed or sponsored by Sony, Fujifilm or any other camera or film maker. Sample photo in the screenshots: John K Thorne, CC0, via Wikimedia Commons.
+ChromaLUT is an independent, unofficial app and is not affiliated with, endorsed or sponsored by Sony, Fujifilm or any other camera or film maker. The built-in film looks are approximations, not made or approved by the makers of the films. They are by Pat David, Marc Roovers, Jan Lohse, Jeremie Louvaert and slay (slaycamera.com), under CC BY-SA 4.0, CC BY 4.0 and MIT; the app names the author, licence and source of each. Sample photo in the screenshots: John K Thorne, CC0, via Wikimedia Commons.
